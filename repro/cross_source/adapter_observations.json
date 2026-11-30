@@ -1,0 +1,282 @@
+{
+  "bagel": {
+    "n_scans": 132,
+    "reference_points": 512,
+    "G1_matched_temperature": {
+      "max_abs_gap": 8.838416110101832e-15,
+      "tol": 1e-09,
+      "pass": true
+    },
+    "G2_neighbor_identity": {
+      "min_match_fraction": 1.0,
+      "pass": true
+    },
+    "G5_preprocessing": {
+      "valid_fraction": [
+        0.8158890625,
+        0.8572578125
+      ],
+      "plane_fraction": [
+        0.9196219114645219,
+        1.0
+      ],
+      "kept_fraction": [
+        0.3376259361626248,
+        0.4834330118234449
+      ],
+      "pass": true
+    }
+  },
+  "cable_gland": {
+    "n_scans": 131,
+    "reference_points": 512,
+    "G1_matched_temperature": {
+      "max_abs_gap": 2.0180038196038197e-14,
+      "tol": 1e-09,
+      "pass": true
+    },
+    "G2_neighbor_identity": {
+      "min_match_fraction": 1.0,
+      "pass": true
+    },
+    "G5_preprocessing": {
+      "valid_fraction": [
+        0.537775,
+        0.64089375
+      ],
+      "plane_fraction": [
+        0.9850657552567056,
+        1.0
+      ],
+      "kept_fraction": [
+        0.2231996481266744,
+        0.30205569917478525
+      ],
+      "pass": true
+    }
+  },
+  "carrot": {
+    "n_scans": 175,
+    "reference_points": 512,
+    "G1_matched_temperature": {
+      "max_abs_gap": 1.5292454802473543e-14,
+      "tol": 1e-09,
+      "pass": true
+    },
+    "G2_neighbor_identity": {
+      "min_match_fraction": 1.0,
+      "pass": true
+    },
+    "G5_preprocessing": {
+      "valid_fraction": [
+        0.978834375,
+        0.98816875
+      ],
+      "plane_fraction": [
+        0.9702607690264519,
+        1.0
+      ],
+      "kept_fraction": [
+        0.030629573447055344,
+        0.09986048482712975
+      ],
+      "pass": true
+    }
+  },
+  "cookie": {
+    "n_scans": 147,
+    "reference_points": 512,
+    "G1_matched_temperature": {
+      "max_abs_gap": 2.0533921785137466e-14,
+      "tol": 1e-09,
+      "pass": true
+    },
+    "G2_neighbor_identity": {
+      "min_match_fraction": 1.0,
+      "pass": true
+    },
+    "G5_preprocessing": {
+      "valid_fraction": [
+        0.889752,
+        0.91806
+      ],
+      "plane_fraction": [
+        0.9629649375344316,
+        1.0
+      ],
+      "kept_fraction": [
+        0.3639011096663876,
+        0.4657616664364056
+      ],
+      "pass": true
+    }
+  },
+  "dowel": {
+    "n_scans": 150,
+    "reference_points": 512,
+    "G1_matched_temperature": {
+      "max_abs_gap": 3.0731493738667126e-14,
+      "tol": 1e-09,
+      "pass": true
+    },
+    "G2_neighbor_identity": {
+      "min_match_fraction": 1.0,
+      "pass": true
+    },
+    "G5_preprocessing": {
+      "valid_fraction": [
+        0.98523125,
+        0.9913125
+      ],
+      "plane_fraction": [
+        1.0,
+        1.0
+      ],
+      "kept_fraction": [
+        0.07617961872189499,
+        0.10061641845718544
+      ],
+      "pass": true
+    }
+  },
+  "foam": {
+    "n_scans": 125,
+    "reference_points": 512,
+    "G1_matched_temperature": {
+      "max_abs_gap": 9.226126806982649e-15,
+      "tol": 1e-09,
+      "pass": true
+    },
+    "G2_neighbor_identity": {
+      "min_match_fraction": 1.0,
+      "pass": true
+    },
+    "G5_preprocessing": {
+      "valid_fraction": [
+        0.9350382716049382,
+        0.9510555555555555
+      ],
+      "plane_fraction": [
+        0.9476810600868174,
+        1.0
+      ],
+      "kept_fraction": [
+        0.3135463872722655,
+        0.3763472231307647
+      ],
+      "pass": true
+    }
+  },
+  "peach": {
+    "n_scans": 150,
+    "reference_points": 512,
+    "G1_matched_temperature": {
+      "max_abs_gap": 1.6557068216460635e-14,
+      "tol": 1e-09,
+      "pass": true
+    },
+    "G2_neighbor_identity": {
+      "min_match_fraction": 1.0,
+      "pass": true
+    },
+    "G5_preprocessing": {
+      "valid_fraction": [
+        0.8186611111111111,
+        0.8684722222222222
+      ],
+      "plane_fraction": [
+        0.9848304243885223,
+        1.0
+      ],
+      "kept_fraction": [
+        0.18528766683168155,
+        0.30393118589551094
+      ],
+      "pass": true
+    }
+  },
+  "potato": {
+    "n_scans": 139,
+    "reference_points": 512,
+    "G1_matched_temperature": {
+      "max_abs_gap": 1.5509295236970644e-14,
+      "tol": 1e-09,
+      "pass": true
+    },
+    "G2_neighbor_identity": {
+      "min_match_fraction": 1.0,
+      "pass": true
+    },
+    "G5_preprocessing": {
+      "valid_fraction": [
+        0.8620296875,
+        0.948928125
+      ],
+      "plane_fraction": [
+        0.9903849972859545,
+        1.0
+      ],
+      "kept_fraction": [
+        0.05779452709733667,
+        0.21749243458138018
+      ],
+      "pass": true
+    }
+  },
+  "rope": {
+    "n_scans": 117,
+    "reference_points": 512,
+    "G1_matched_temperature": {
+      "max_abs_gap": 2.4882439858542327e-14,
+      "tol": 1e-09,
+      "pass": true
+    },
+    "G2_neighbor_identity": {
+      "min_match_fraction": 1.0,
+      "pass": true
+    },
+    "G5_preprocessing": {
+      "valid_fraction": [
+        0.9861277777777778,
+        0.99515
+      ],
+      "plane_fraction": [
+        0.9518310158157308,
+        0.9551398165968528
+      ],
+      "kept_fraction": [
+        0.13492931672837427,
+        0.15890413261104608
+      ],
+      "pass": true
+    }
+  },
+  "tire": {
+    "n_scans": 130,
+    "reference_points": 512,
+    "G1_matched_temperature": {
+      "max_abs_gap": 2.0935510269826096e-14,
+      "tol": 1e-09,
+      "pass": true
+    },
+    "G2_neighbor_identity": {
+      "min_match_fraction": 1.0,
+      "pass": true
+    },
+    "G5_preprocessing": {
+      "valid_fraction": [
+        0.8441583333333333,
+        0.8534895833333334
+      ],
+      "plane_fraction": [
+        0.9772510376759711,
+        1.0
+      ],
+      "kept_fraction": [
+        0.22364894162166424,
+        0.2671194654526764
+      ],
+      "pass": true
+    }
+  }
+}

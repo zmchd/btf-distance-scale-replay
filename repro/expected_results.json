@@ -1,0 +1,115 @@
+{
+  "fixture_scans": 96,
+  "score_rows": 603,
+  "tolerance": 1e-12,
+  "source_sha256": {
+    "FIXTURE_ALL12.json": "a9f7f9824d91abac2b3f43e66c50f50efd06eb05a56c1f168ee08ce1e4357db7",
+    "OBJECT_MECHANISM_603.csv": "632cb77c299068bfd32463c220ba3dcfc7f36285d007dfc6229a8afc27b3a874",
+    "OBJECT_RULE_MATRIX_20261122.json": "21c8725a2cf121a7711e5d352a9c18ee1df3b1dd6f588edaace22f62efa784bd",
+    "POOLED_VS_CLASS_THRESHOLD.json": "531c91f737bc93e1f5ce8bdf2594dca0e71b154455d1f2d9d36d13e290f7d1b4"
+  },
+  "rules": {
+    "max_nearest_neighbor": {
+      "strict_reversals": 0,
+      "ambiguous_pairs": 0,
+      "decreases": 0,
+      "increases": 0,
+      "unchanged": 96
+    },
+    "fixed_temperature": {
+      "strict_reversals": 0,
+      "ambiguous_pairs": 0,
+      "decreases": 0,
+      "increases": 0,
+      "unchanged": 96
+    },
+    "dimension_temperature": {
+      "strict_reversals": 19,
+      "ambiguous_pairs": 0,
+      "decreases": 96,
+      "increases": 0,
+      "unchanged": 0
+    },
+    "constant_scale_control": {
+      "strict_reversals": 0,
+      "ambiguous_pairs": 0,
+      "decreases": 96,
+      "increases": 0,
+      "unchanged": 0
+    }
+  },
+  "q95": {
+    "class_specific": {
+      "macro_recall_raw": 0.12791666666666668,
+      "macro_recall_r33": 0.06444444444444446,
+      "defect_tp_raw": 38,
+      "defect_tp_r33": 19,
+      "defect_alarm_to_miss": 19,
+      "defect_miss_to_alarm": 0,
+      "normal_false_alarm_to_no_alarm": 5,
+      "normal_no_alarm_to_false_alarm": 0,
+      "threshold_min": 0.6180297834209049,
+      "threshold_max": 3.8288648318040264
+    },
+    "pooled": {
+      "macro_recall_raw": 0.08333333333333333,
+      "macro_recall_r33": 0.08333333333333333,
+      "defect_tp_raw": 25,
+      "defect_tp_r33": 25,
+      "defect_alarm_to_miss": 0,
+      "defect_miss_to_alarm": 0,
+      "normal_false_alarm_to_no_alarm": 2,
+      "normal_no_alarm_to_false_alarm": 0,
+      "threshold": 3.0615406056378904
+    }
+  },
+  "q99": {
+    "class_specific": {
+      "macro_recall_raw": 0.07777777777777778,
+      "macro_recall_r33": 0.04055555555555555,
+      "defect_tp_raw": 23,
+      "defect_tp_r33": 12,
+      "defect_alarm_to_miss": 11,
+      "defect_miss_to_alarm": 0,
+      "normal_false_alarm_to_no_alarm": 0,
+      "normal_no_alarm_to_false_alarm": 0,
+      "threshold_min": 0.6444845544980352,
+      "threshold_max": 3.8565406216399047
+    },
+    "pooled": {
+      "macro_recall_raw": 0.043333333333333335,
+      "macro_recall_r33": 0.03666666666666667,
+      "defect_tp_raw": 13,
+      "defect_tp_r33": 11,
+      "defect_alarm_to_miss": 2,
+      "defect_miss_to_alarm": 0,
+      "normal_false_alarm_to_no_alarm": 1,
+      "normal_no_alarm_to_false_alarm": 0,
+      "threshold": 3.6526014304378496
+    }
+  },
+  "scale_sweep": {
+    "grid_points": 61,
+    "c_min": 0.001,
+    "c_max": 1000.0,
+    "anchors": {
+      "0.001": [0, 0],
+      "0.003": [0, 0],
+      "0.01": [1, 1],
+      "0.03": [0, 0],
+      "0.1": [2, 2],
+      "0.3": [9, 4],
+      "1.0": [19, 13],
+      "3.0": [32, 22],
+      "10.0": [29, 14],
+      "30.0": [28, 15],
+      "100.0": [52, 27],
+      "1000.0": [13, 7]
+    },
+    "peak": {
+      "total": 57,
+      "normal_defect": 33
+    },
+    "min_pair_gap_floor": 1e-09
+  }
+}

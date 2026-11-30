@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this replay package, please cite the manuscript it accompanies."
+title: "Distance Scale and Rank Reversals in a 3D Anomaly Scorer — replay package (Online Resource 2)"
+authors:
+  - family-names: "Chen"
+    given-names: "Haodong"
+  - family-names: "Sun"
+    given-names: "Zaiwang"
+  - family-names: "Song"
+    given-names: "Zeqi"
+  - family-names: "Zhang"
+    given-names: "Junsi"
+  - family-names: "Yang"
+    given-names: "Zhenjie"
+year: 2026
+type: software
+license: MIT
+repository-code: ""

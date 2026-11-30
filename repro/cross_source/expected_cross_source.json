@@ -1,0 +1,729 @@
+{
+  "mvtec": {
+    "split_counts": {
+      "validation/normal": 242,
+      "test/defect": 919,
+      "test/normal": 235
+    },
+    "positions": {
+      "bagel": {
+        "n": 132,
+        "q": 0.00042152156022516607,
+        "relative_mean_score_pct": -0.10772692473940415
+      },
+      "cable_gland": {
+        "n": 131,
+        "q": 0.00012983221754170297,
+        "relative_mean_score_pct": -0.043841814568679194
+      },
+      "carrot": {
+        "n": 175,
+        "q": 0.00025568162218877463,
+        "relative_mean_score_pct": -0.08533128498233733
+      },
+      "cookie": {
+        "n": 147,
+        "q": 0.00022227374159764795,
+        "relative_mean_score_pct": -0.046324586284141045
+      },
+      "dowel": {
+        "n": 150,
+        "q": 7.600097966952132e-05,
+        "relative_mean_score_pct": -0.018325453528589275
+      },
+      "foam": {
+        "n": 125,
+        "q": 0.00014388991246607936,
+        "relative_mean_score_pct": -0.04419442937333429
+      },
+      "peach": {
+        "n": 150,
+        "q": 0.0001474622727394327,
+        "relative_mean_score_pct": -0.042210862535352334
+      },
+      "potato": {
+        "n": 139,
+        "q": 0.00018333065549590503,
+        "relative_mean_score_pct": -0.0436794265763929
+      },
+      "rope": {
+        "n": 117,
+        "q": 0.0003707132440595586,
+        "relative_mean_score_pct": -0.1568657472931334
+      },
+      "tire": {
+        "n": 130,
+        "q": 0.0005777451579815117,
+        "relative_mean_score_pct": -0.10930471240996331
+      }
+    },
+    "overall": {
+      "n": 1396,
+      "q": 0.00020198859834113874,
+      "relative_mean_score_pct": -0.08003024624919641
+    },
+    "native": {
+      "total": {
+        "all_pairs": 97979,
+        "normal_defect_pairs": 43924,
+        "reversals": 34,
+        "normal_defect_reversals": 13,
+        "normal_to_defect_order": 7,
+        "defect_to_normal_order": 6
+      },
+      "by_class": {
+        "bagel": {
+          "all_pairs": 8646,
+          "normal_defect_pairs": 3872,
+          "reversals": 4,
+          "normal_defect_reversals": 1,
+          "normal_to_defect_order": 1,
+          "defect_to_normal_order": 0
+        },
+        "cable_gland": {
+          "all_pairs": 8515,
+          "normal_defect_pairs": 3828,
+          "reversals": 4,
+          "normal_defect_reversals": 1,
+          "normal_to_defect_order": 1,
+          "defect_to_normal_order": 0
+        },
+        "carrot": {
+          "all_pairs": 15225,
+          "normal_defect_pairs": 6250,
+          "reversals": 3,
+          "normal_defect_reversals": 2,
+          "normal_to_defect_order": 1,
+          "defect_to_normal_order": 1
+        },
+        "cookie": {
+          "all_pairs": 10731,
+          "normal_defect_pairs": 4700,
+          "reversals": 4,
+          "normal_defect_reversals": 1,
+          "normal_to_defect_order": 0,
+          "defect_to_normal_order": 1
+        },
+        "dowel": {
+          "all_pairs": 11175,
+          "normal_defect_pairs": 5000,
+          "reversals": 3,
+          "normal_defect_reversals": 1,
+          "normal_to_defect_order": 1,
+          "defect_to_normal_order": 0
+        },
+        "foam": {
+          "all_pairs": 7750,
+          "normal_defect_pairs": 3600,
+          "reversals": 5,
+          "normal_defect_reversals": 2,
+          "normal_to_defect_order": 1,
+          "defect_to_normal_order": 1
+        },
+        "peach": {
+          "all_pairs": 11175,
+          "normal_defect_pairs": 5000,
+          "reversals": 4,
+          "normal_defect_reversals": 2,
+          "normal_to_defect_order": 0,
+          "defect_to_normal_order": 2
+        },
+        "potato": {
+          "all_pairs": 9591,
+          "normal_defect_pairs": 4324,
+          "reversals": 3,
+          "normal_defect_reversals": 2,
+          "normal_to_defect_order": 1,
+          "defect_to_normal_order": 1
+        },
+        "rope": {
+          "all_pairs": 6786,
+          "normal_defect_pairs": 3350,
+          "reversals": 3,
+          "normal_defect_reversals": 1,
+          "normal_to_defect_order": 1,
+          "defect_to_normal_order": 0
+        },
+        "tire": {
+          "all_pairs": 8385,
+          "normal_defect_pairs": 4000,
+          "reversals": 1,
+          "normal_defect_reversals": 0,
+          "normal_to_defect_order": 0,
+          "defect_to_normal_order": 0
+        }
+      }
+    },
+    "native_1e-15": {
+      "all_pairs": 97979,
+      "normal_defect_pairs": 43924,
+      "reversals": 34,
+      "normal_defect_reversals": 13,
+      "normal_to_defect_order": 7,
+      "defect_to_normal_order": 6
+    },
+    "uniform_1000": {
+      "total": {
+        "all_pairs": 97979,
+        "normal_defect_pairs": 43924,
+        "reversals": 4707,
+        "normal_defect_reversals": 1931,
+        "normal_to_defect_order": 948,
+        "defect_to_normal_order": 983
+      },
+      "by_class": {
+        "bagel": {
+          "all_pairs": 8646,
+          "normal_defect_pairs": 3872,
+          "reversals": 279,
+          "normal_defect_reversals": 107,
+          "normal_to_defect_order": 54,
+          "defect_to_normal_order": 53
+        },
+        "cable_gland": {
+          "all_pairs": 8515,
+          "normal_defect_pairs": 3828,
+          "reversals": 541,
+          "normal_defect_reversals": 219,
+          "normal_to_defect_order": 94,
+          "defect_to_normal_order": 125
+        },
+        "carrot": {
+          "all_pairs": 15225,
+          "normal_defect_pairs": 6250,
+          "reversals": 487,
+          "normal_defect_reversals": 204,
+          "normal_to_defect_order": 121,
+          "defect_to_normal_order": 83
+        },
+        "cookie": {
+          "all_pairs": 10731,
+          "normal_defect_pairs": 4700,
+          "reversals": 393,
+          "normal_defect_reversals": 93,
+          "normal_to_defect_order": 65,
+          "defect_to_normal_order": 28
+        },
+        "dowel": {
+          "all_pairs": 11175,
+          "normal_defect_pairs": 5000,
+          "reversals": 927,
+          "normal_defect_reversals": 434,
+          "normal_to_defect_order": 245,
+          "defect_to_normal_order": 189
+        },
+        "foam": {
+          "all_pairs": 7750,
+          "normal_defect_pairs": 3600,
+          "reversals": 649,
+          "normal_defect_reversals": 293,
+          "normal_to_defect_order": 135,
+          "defect_to_normal_order": 158
+        },
+        "peach": {
+          "all_pairs": 11175,
+          "normal_defect_pairs": 5000,
+          "reversals": 670,
+          "normal_defect_reversals": 292,
+          "normal_to_defect_order": 97,
+          "defect_to_normal_order": 195
+        },
+        "potato": {
+          "all_pairs": 9591,
+          "normal_defect_pairs": 4324,
+          "reversals": 418,
+          "normal_defect_reversals": 161,
+          "normal_to_defect_order": 78,
+          "defect_to_normal_order": 83
+        },
+        "rope": {
+          "all_pairs": 6786,
+          "normal_defect_pairs": 3350,
+          "reversals": 189,
+          "normal_defect_reversals": 46,
+          "normal_to_defect_order": 12,
+          "defect_to_normal_order": 34
+        },
+        "tire": {
+          "all_pairs": 8385,
+          "normal_defect_pairs": 4000,
+          "reversals": 154,
+          "normal_defect_reversals": 82,
+          "normal_to_defect_order": 47,
+          "defect_to_normal_order": 35
+        }
+      }
+    },
+    "q_after_uniform_1000": [
+      0.07600097966952132,
+      0.5777451579815117
+    ],
+    "curve": [
+      {
+        "q": 0.0001,
+        "all_pairs": 97979,
+        "normal_defect_pairs": 43924,
+        "reversals": 25,
+        "normal_defect_reversals": 8,
+        "normal_to_defect_order": 5,
+        "defect_to_normal_order": 3
+      },
+      {
+        "q": 0.0003,
+        "all_pairs": 97979,
+        "normal_defect_pairs": 43924,
+        "reversals": 74,
+        "normal_defect_reversals": 34,
+        "normal_to_defect_order": 14,
+        "defect_to_normal_order": 20
+      },
+      {
+        "q": 0.001,
+        "all_pairs": 97979,
+        "normal_defect_pairs": 43924,
+        "reversals": 216,
+        "normal_defect_reversals": 85,
+        "normal_to_defect_order": 24,
+        "defect_to_normal_order": 61
+      },
+      {
+        "q": 0.003,
+        "all_pairs": 97979,
+        "normal_defect_pairs": 43924,
+        "reversals": 686,
+        "normal_defect_reversals": 273,
+        "normal_to_defect_order": 112,
+        "defect_to_normal_order": 161
+      },
+      {
+        "q": 0.01,
+        "all_pairs": 97979,
+        "normal_defect_pairs": 43924,
+        "reversals": 1792,
+        "normal_defect_reversals": 710,
+        "normal_to_defect_order": 340,
+        "defect_to_normal_order": 370
+      },
+      {
+        "q": 0.03,
+        "all_pairs": 97979,
+        "normal_defect_pairs": 43924,
+        "reversals": 3782,
+        "normal_defect_reversals": 1539,
+        "normal_to_defect_order": 694,
+        "defect_to_normal_order": 845
+      },
+      {
+        "q": 0.1,
+        "all_pairs": 97979,
+        "normal_defect_pairs": 43924,
+        "reversals": 5099,
+        "normal_defect_reversals": 2083,
+        "normal_to_defect_order": 1035,
+        "defect_to_normal_order": 1048
+      },
+      {
+        "q": 0.3,
+        "all_pairs": 97979,
+        "normal_defect_pairs": 43924,
+        "reversals": 3787,
+        "normal_defect_reversals": 1525,
+        "normal_to_defect_order": 798,
+        "defect_to_normal_order": 727
+      },
+      {
+        "q": 1.0,
+        "all_pairs": 97979,
+        "normal_defect_pairs": 43924,
+        "reversals": 4156,
+        "normal_defect_reversals": 1674,
+        "normal_to_defect_order": 850,
+        "defect_to_normal_order": 824
+      }
+    ]
+  },
+  "real3d": {
+    "split_counts": {
+      "fixture/normal": 49,
+      "fixture/defect": 47
+    },
+    "positions": {
+      "airplane": {
+        "n": 8,
+        "q": 0.018740831949556537,
+        "relative_mean_score_pct": -3.6343701285025065
+      },
+      "car": {
+        "n": 8,
+        "q": 0.02029477348626992,
+        "relative_mean_score_pct": -1.4082042932220928
+      },
+      "candybar": {
+        "n": 8,
+        "q": 0.015242134319301253,
+        "relative_mean_score_pct": -1.7403236286566814
+      },
+      "chicken": {
+        "n": 8,
+        "q": 0.022590284125035196,
+        "relative_mean_score_pct": -2.7486020189750104
+      },
+      "diamond": {
+        "n": 8,
+        "q": 0.0025178616600205045,
+        "relative_mean_score_pct": -0.5012492927147227
+      },
+      "duck": {
+        "n": 8,
+        "q": 0.0025080390622549136,
+        "relative_mean_score_pct": -0.2916261698090894
+      },
+      "fish": {
+        "n": 8,
+        "q": 0.022622779432976116,
+        "relative_mean_score_pct": -2.953021956695523
+      },
+      "gemstone": {
+        "n": 8,
+        "q": 0.004854285834041116,
+        "relative_mean_score_pct": -0.8528346582201363
+      },
+      "seahorse": {
+        "n": 8,
+        "q": 0.026968618452201998,
+        "relative_mean_score_pct": -2.354953948056515
+      },
+      "shell": {
+        "n": 8,
+        "q": 0.04932882006158198,
+        "relative_mean_score_pct": -5.424194982177011
+      },
+      "starfish": {
+        "n": 8,
+        "q": 0.03650889447207488,
+        "relative_mean_score_pct": -5.660035780817507
+      },
+      "toffees": {
+        "n": 8,
+        "q": 0.07848920930875364,
+        "relative_mean_score_pct": -4.764040964493499
+      }
+    },
+    "overall": {
+      "n": 96,
+      "q": 0.020181921855941944,
+      "relative_mean_score_pct": -2.4892293706413438
+    },
+    "native": {
+      "total": {
+        "all_pairs": 336,
+        "normal_defect_pairs": 187,
+        "reversals": 19,
+        "normal_defect_reversals": 13,
+        "normal_to_defect_order": 6,
+        "defect_to_normal_order": 7
+      },
+      "by_class": {
+        "airplane": {
+          "all_pairs": 28,
+          "normal_defect_pairs": 16,
+          "reversals": 2,
+          "normal_defect_reversals": 1,
+          "normal_to_defect_order": 1,
+          "defect_to_normal_order": 0
+        },
+        "car": {
+          "all_pairs": 28,
+          "normal_defect_pairs": 16,
+          "reversals": 2,
+          "normal_defect_reversals": 2,
+          "normal_to_defect_order": 1,
+          "defect_to_normal_order": 1
+        },
+        "candybar": {
+          "all_pairs": 28,
+          "normal_defect_pairs": 16,
+          "reversals": 1,
+          "normal_defect_reversals": 0,
+          "normal_to_defect_order": 0,
+          "defect_to_normal_order": 0
+        },
+        "chicken": {
+          "all_pairs": 28,
+          "normal_defect_pairs": 15,
+          "reversals": 1,
+          "normal_defect_reversals": 0,
+          "normal_to_defect_order": 0,
+          "defect_to_normal_order": 0
+        },
+        "diamond": {
+          "all_pairs": 28,
+          "normal_defect_pairs": 16,
+          "reversals": 1,
+          "normal_defect_reversals": 1,
+          "normal_to_defect_order": 1,
+          "defect_to_normal_order": 0
+        },
+        "duck": {
+          "all_pairs": 28,
+          "normal_defect_pairs": 16,
+          "reversals": 1,
+          "normal_defect_reversals": 1,
+          "normal_to_defect_order": 1,
+          "defect_to_normal_order": 0
+        },
+        "fish": {
+          "all_pairs": 28,
+          "normal_defect_pairs": 16,
+          "reversals": 4,
+          "normal_defect_reversals": 3,
+          "normal_to_defect_order": 0,
+          "defect_to_normal_order": 3
+        },
+        "gemstone": {
+          "all_pairs": 28,
+          "normal_defect_pairs": 12,
+          "reversals": 0,
+          "normal_defect_reversals": 0,
+          "normal_to_defect_order": 0,
+          "defect_to_normal_order": 0
+        },
+        "seahorse": {
+          "all_pairs": 28,
+          "normal_defect_pairs": 16,
+          "reversals": 0,
+          "normal_defect_reversals": 0,
+          "normal_to_defect_order": 0,
+          "defect_to_normal_order": 0
+        },
+        "shell": {
+          "all_pairs": 28,
+          "normal_defect_pairs": 16,
+          "reversals": 0,
+          "normal_defect_reversals": 0,
+          "normal_to_defect_order": 0,
+          "defect_to_normal_order": 0
+        },
+        "starfish": {
+          "all_pairs": 28,
+          "normal_defect_pairs": 16,
+          "reversals": 0,
+          "normal_defect_reversals": 0,
+          "normal_to_defect_order": 0,
+          "defect_to_normal_order": 0
+        },
+        "toffees": {
+          "all_pairs": 28,
+          "normal_defect_pairs": 16,
+          "reversals": 7,
+          "normal_defect_reversals": 5,
+          "normal_to_defect_order": 2,
+          "defect_to_normal_order": 3
+        }
+      }
+    },
+    "native_1e-15": {
+      "all_pairs": 336,
+      "normal_defect_pairs": 187,
+      "reversals": 19,
+      "normal_defect_reversals": 13,
+      "normal_to_defect_order": 6,
+      "defect_to_normal_order": 7
+    },
+    "uniform_1000": {
+      "total": {
+        "all_pairs": 336,
+        "normal_defect_pairs": 187,
+        "reversals": 13,
+        "normal_defect_reversals": 7,
+        "normal_to_defect_order": 3,
+        "defect_to_normal_order": 4
+      },
+      "by_class": {
+        "airplane": {
+          "all_pairs": 28,
+          "normal_defect_pairs": 16,
+          "reversals": 1,
+          "normal_defect_reversals": 1,
+          "normal_to_defect_order": 1,
+          "defect_to_normal_order": 0
+        },
+        "car": {
+          "all_pairs": 28,
+          "normal_defect_pairs": 16,
+          "reversals": 0,
+          "normal_defect_reversals": 0,
+          "normal_to_defect_order": 0,
+          "defect_to_normal_order": 0
+        },
+        "candybar": {
+          "all_pairs": 28,
+          "normal_defect_pairs": 16,
+          "reversals": 2,
+          "normal_defect_reversals": 1,
+          "normal_to_defect_order": 1,
+          "defect_to_normal_order": 0
+        },
+        "chicken": {
+          "all_pairs": 28,
+          "normal_defect_pairs": 15,
+          "reversals": 2,
+          "normal_defect_reversals": 1,
+          "normal_to_defect_order": 0,
+          "defect_to_normal_order": 1
+        },
+        "diamond": {
+          "all_pairs": 28,
+          "normal_defect_pairs": 16,
+          "reversals": 5,
+          "normal_defect_reversals": 2,
+          "normal_to_defect_order": 1,
+          "defect_to_normal_order": 1
+        },
+        "duck": {
+          "all_pairs": 28,
+          "normal_defect_pairs": 16,
+          "reversals": 3,
+          "normal_defect_reversals": 2,
+          "normal_to_defect_order": 0,
+          "defect_to_normal_order": 2
+        },
+        "fish": {
+          "all_pairs": 28,
+          "normal_defect_pairs": 16,
+          "reversals": 0,
+          "normal_defect_reversals": 0,
+          "normal_to_defect_order": 0,
+          "defect_to_normal_order": 0
+        },
+        "gemstone": {
+          "all_pairs": 28,
+          "normal_defect_pairs": 12,
+          "reversals": 0,
+          "normal_defect_reversals": 0,
+          "normal_to_defect_order": 0,
+          "defect_to_normal_order": 0
+        },
+        "seahorse": {
+          "all_pairs": 28,
+          "normal_defect_pairs": 16,
+          "reversals": 0,
+          "normal_defect_reversals": 0,
+          "normal_to_defect_order": 0,
+          "defect_to_normal_order": 0
+        },
+        "shell": {
+          "all_pairs": 28,
+          "normal_defect_pairs": 16,
+          "reversals": 0,
+          "normal_defect_reversals": 0,
+          "normal_to_defect_order": 0,
+          "defect_to_normal_order": 0
+        },
+        "starfish": {
+          "all_pairs": 28,
+          "normal_defect_pairs": 16,
+          "reversals": 0,
+          "normal_defect_reversals": 0,
+          "normal_to_defect_order": 0,
+          "defect_to_normal_order": 0
+        },
+        "toffees": {
+          "all_pairs": 28,
+          "normal_defect_pairs": 16,
+          "reversals": 0,
+          "normal_defect_reversals": 0,
+          "normal_to_defect_order": 0,
+          "defect_to_normal_order": 0
+        }
+      }
+    },
+    "q_after_uniform_1000": [
+      2.5080390622549134,
+      78.48920930875364
+    ],
+    "curve": [
+      {
+        "q": 0.0001,
+        "all_pairs": 336,
+        "normal_defect_pairs": 187,
+        "reversals": 1,
+        "normal_defect_reversals": 1,
+        "normal_to_defect_order": 0,
+        "defect_to_normal_order": 1
+      },
+      {
+        "q": 0.0003,
+        "all_pairs": 336,
+        "normal_defect_pairs": 187,
+        "reversals": 0,
+        "normal_defect_reversals": 0,
+        "normal_to_defect_order": 0,
+        "defect_to_normal_order": 0
+      },
+      {
+        "q": 0.001,
+        "all_pairs": 336,
+        "normal_defect_pairs": 187,
+        "reversals": 0,
+        "normal_defect_reversals": 0,
+        "normal_to_defect_order": 0,
+        "defect_to_normal_order": 0
+      },
+      {
+        "q": 0.003,
+        "all_pairs": 336,
+        "normal_defect_pairs": 187,
+        "reversals": 6,
+        "normal_defect_reversals": 6,
+        "normal_to_defect_order": 4,
+        "defect_to_normal_order": 2
+      },
+      {
+        "q": 0.01,
+        "all_pairs": 336,
+        "normal_defect_pairs": 187,
+        "reversals": 9,
+        "normal_defect_reversals": 4,
+        "normal_to_defect_order": 2,
+        "defect_to_normal_order": 2
+      },
+      {
+        "q": 0.03,
+        "all_pairs": 336,
+        "normal_defect_pairs": 187,
+        "reversals": 25,
+        "normal_defect_reversals": 15,
+        "normal_to_defect_order": 6,
+        "defect_to_normal_order": 9
+      },
+      {
+        "q": 0.1,
+        "all_pairs": 336,
+        "normal_defect_pairs": 187,
+        "reversals": 35,
+        "normal_defect_reversals": 22,
+        "normal_to_defect_order": 14,
+        "defect_to_normal_order": 8
+      },
+      {
+        "q": 0.3,
+        "all_pairs": 336,
+        "normal_defect_pairs": 187,
+        "reversals": 26,
+        "normal_defect_reversals": 11,
+        "normal_to_defect_order": 7,
+        "defect_to_normal_order": 4
+      },
+      {
+        "q": 1.0,
+        "all_pairs": 336,
+        "normal_defect_pairs": 187,
+        "reversals": 23,
+        "normal_defect_reversals": 11,
+        "normal_to_defect_order": 6,
+        "defect_to_normal_order": 5
+      }
+    ]
+  }
+}
