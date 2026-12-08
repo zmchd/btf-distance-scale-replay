@@ -260,6 +260,30 @@ def main():
         if min_gap < sweep_expected["min_pair_gap_floor"]:
             failures.append(f"scale_sweep.min_pair_gap: {min_gap:.3e} below floor")
 
+    hold_expected = expected.get("holdout")
+    holdout_summary = None
+    if hold_expected:
+        import holdout_transfer
+
+        holdout_summary, _ = holdout_transfer.compute()
+        mapping = {
+            "q95_class_new_misses": ("q95_class", "new_misses"),
+            "q95_pooled_new_misses": ("q95_pooled", "new_misses"),
+            "q95_class_false_alarms_removed": ("q95_class", "false_alarms_removed"),
+            "q95_pooled_false_alarms_removed": ("q95_pooled", "false_alarms_removed"),
+        }
+        for key, (group, stat_name) in mapping.items():
+            for stat, want in hold_expected[key].items():
+                got = holdout_summary[group][stat_name][stat]
+                if not close(got, want):
+                    failures.append(f"holdout.{key}.{stat}: {got!r} != {want!r}")
+        for key, got in (("q95_class_raw_tp_median", holdout_summary["q95_class"]["raw_tp_median"]),
+                         ("q95_pooled_raw_tp_median", holdout_summary["q95_pooled"]["raw_tp_median"]),
+                         ("q95_paired_share_class_higher",
+                          holdout_summary["q95_paired"]["share_class_higher"])):
+            if not close(got, hold_expected[key]):
+                failures.append(f"holdout.{key}: {got!r} != {hold_expected[key]!r}")
+
     groups = defaultdict(list)
     for row in fixture:
         groups[row["class"]].append(row)
@@ -272,6 +296,10 @@ def main():
         "q95_pooled_normal_crossings": observed["q95"]["pooled"]["normal_false_alarm_to_no_alarm"],
         "scale_sweep_peak_total": max(r["total"] for r in sweep_grid) if sweep_grid else None,
         "scale_sweep_peak_normal_defect": max(r["normal_defect"] for r in sweep_grid) if sweep_grid else None,
+        "holdout_q95_class_new_misses_median": (
+            holdout_summary["q95_class"]["new_misses"]["median"] if holdout_summary else None),
+        "holdout_q95_pooled_new_misses_median": (
+            holdout_summary["q95_pooled"]["new_misses"]["median"] if holdout_summary else None),
     }
     print(json.dumps(summary, indent=2))
     if failures:

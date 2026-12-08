@@ -15,8 +15,12 @@ This directory is self-contained. It contains no point clouds, no GT point label
 | `reproduce.py` | pure-stdlib recomputation and assertion entry point |
 | `scale_sweep.py` | pure-stdlib distance-scale sweep, writes `outputs/scale_sweep.csv` |
 | `make_figure_2.py` | renders Figure 2 from the sweep table (needs matplotlib) |
+| `holdout_transfer.py` | 1,000 held-out splits for Table 3 and Figure 3, writes `outputs/holdout_transfer.csv` and `.json` |
+| `make_figure_3.py` | renders Figure 3 from the held-out table (needs matplotlib) |
 | `outputs/scale_sweep.csv` | 61-point sweep, columns `c,total,normal_defect,normal_normal,defect_defect,mean_ratio,min_gap` |
 | `outputs/Figure_2_scale_sweep.pdf` | vector figure used in the manuscript |
+| `outputs/holdout_transfer.csv` | per-draw counts for both threshold policies |
+| `outputs/Figure_3_holdout.pdf` | vector figure used in the manuscript |
 | `expected_results.json` | recorded values extracted from the frozen analysis records |
 | `README.md` | this file |
 
@@ -26,6 +30,7 @@ From any directory:
 
 ```bash
 python3 /path/to/repro/reproduce.py
+python3 /path/to/repro/holdout_transfer.py    # rewrites outputs/holdout_transfer.csv and .json
 ```
 
 The script reads its inputs relative to its own location, so the working directory does not matter. Exit code 0 and `PASS: all recorded values match` indicate success.
@@ -41,7 +46,9 @@ The script reads its inputs relative to its own location, so the working directo
   "q95_pooled_defect_crossings": 0,
   "q95_pooled_normal_crossings": 2,
   "scale_sweep_peak_total": 57,
-  "scale_sweep_peak_normal_defect": 33
+  "scale_sweep_peak_normal_defect": 33,
+  "holdout_q95_class_new_misses_median": 15.0,
+  "holdout_q95_pooled_new_misses_median": 0.0
 }
 PASS: all recorded values match
 ```
@@ -53,6 +60,7 @@ PASS: all recorded values match
 - Strict reversal: one arm's score difference exceeds `1e-12` and the other falls below `-1e-12`.
 - Thresholds: nearest-rank quantile. Class-specific q95/q99 uses each class's raw normal scores; pooled q95/q99 uses one threshold from all raw normal scores. The same numeric threshold is applied to both arms without recalibration.
 - Distance-scale sweep: every saved distance is multiplied by `c` over 61 log-spaced values from `1e-3` to `1e3`, and the strict reversal count is recomputed at each. Because the rule depends on the distances only through `(r_j - s)/T`, this is equivalent to sweeping the temperature. The sweep also records the smallest absolute pair gap, to show that the zero counts at both ends are not tie artefacts (`min_gap` stays above `2e-9`, three orders above the tie tolerance).
+- Held-out transfer: within each class the 302 normal scan files are shuffled and split in half; the first half estimates the threshold and the second half plus all 301 defect files form the evaluation set. Defects never enter estimation. Both a class-specific and a pooled q95 threshold are applied unchanged to the raw and 33D arms over 1,000 draws with seed 20261207. `reproduce.py` asserts the recorded medians (15 class-specific, 0 pooled) and the 5th–95th percentile bounds; the per-draw table is `outputs/holdout_transfer.csv`.
 
 ## Label policy
 
