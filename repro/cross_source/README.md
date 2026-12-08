@@ -6,4 +6,5 @@ Inputs contain archived distance tuples and object labels without scan identifie
 
 The replay divides scaled scores by the input multiplier before tie classification. The native tolerance cross-check compares 1e-12 with 1e-15. The common-grid calculation selects a separate multiplier per category. The uniform 1,000-fold calculation uses a single multiplier for all MVTec categories.
 
-Run python make_figure_4.py with ReportLab to regenerate Figure 4 as a vector PDF from the replay summary.
+Run python make_figure_5.py with ReportLab to regenerate Fig. 5 of the manuscript as a vector PDF from the replay summary.
+
