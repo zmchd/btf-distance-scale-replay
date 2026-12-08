@@ -1,0 +1,190 @@
+{
+  "q95_class": {
+    "new_misses": {
+      "median": 15.0,
+      "p05": 9,
+      "p95": 22,
+      "min": 6,
+      "max": 27,
+      "mean": 15.242,
+      "share_zero": 0.0
+    },
+    "false_alarms_removed": {
+      "median": 6.0,
+      "p05": 2,
+      "p95": 11,
+      "min": 0,
+      "max": 15,
+      "mean": 5.91,
+      "share_zero": 0.011
+    },
+    "new_false_alarms": {
+      "median": 0.0,
+      "p05": 0,
+      "p95": 0,
+      "min": 0,
+      "max": 0,
+      "mean": 0.0,
+      "share_zero": 1.0
+    },
+    "recovered": {
+      "median": 0.0,
+      "p05": 0,
+      "p95": 0,
+      "min": 0,
+      "max": 0,
+      "mean": 0.0,
+      "share_zero": 1.0
+    },
+    "defect_scans_median": 301.0,
+    "normal_scans_median": 156.0,
+    "raw_tp_median": 36.0,
+    "r33_tp_median": 20.0
+  },
+  "q95_pooled": {
+    "new_misses": {
+      "median": 0.0,
+      "p05": 0,
+      "p95": 2,
+      "min": 0,
+      "max": 2,
+      "mean": 0.44,
+      "share_zero": 0.646
+    },
+    "false_alarms_removed": {
+      "median": 1.0,
+      "p05": 0,
+      "p95": 2,
+      "min": 0,
+      "max": 3,
+      "mean": 0.829,
+      "share_zero": 0.377
+    },
+    "new_false_alarms": {
+      "median": 0.0,
+      "p05": 0,
+      "p95": 0,
+      "min": 0,
+      "max": 0,
+      "mean": 0.0,
+      "share_zero": 1.0
+    },
+    "recovered": {
+      "median": 0.0,
+      "p05": 0,
+      "p95": 0,
+      "min": 0,
+      "max": 0,
+      "mean": 0.0,
+      "share_zero": 1.0
+    },
+    "defect_scans_median": 301.0,
+    "normal_scans_median": 156.0,
+    "raw_tp_median": 25.0,
+    "r33_tp_median": 25.0
+  },
+  "q99_class": {
+    "new_misses": {
+      "median": 15.0,
+      "p05": 9,
+      "p95": 22,
+      "min": 6,
+      "max": 27,
+      "mean": 15.242,
+      "share_zero": 0.0
+    },
+    "false_alarms_removed": {
+      "median": 6.0,
+      "p05": 2,
+      "p95": 11,
+      "min": 0,
+      "max": 15,
+      "mean": 5.91,
+      "share_zero": 0.011
+    },
+    "new_false_alarms": {
+      "median": 0.0,
+      "p05": 0,
+      "p95": 0,
+      "min": 0,
+      "max": 0,
+      "mean": 0.0,
+      "share_zero": 1.0
+    },
+    "recovered": {
+      "median": 0.0,
+      "p05": 0,
+      "p95": 0,
+      "min": 0,
+      "max": 0,
+      "mean": 0.0,
+      "share_zero": 1.0
+    },
+    "defect_scans_median": 301.0,
+    "normal_scans_median": 156.0,
+    "raw_tp_median": 36.0,
+    "r33_tp_median": 20.0
+  },
+  "q99_pooled": {
+    "new_misses": {
+      "median": 2.0,
+      "p05": 1,
+      "p95": 2,
+      "min": 0,
+      "max": 2,
+      "mean": 1.698,
+      "share_zero": 0.042
+    },
+    "false_alarms_removed": {
+      "median": 0.0,
+      "p05": 0,
+      "p95": 1,
+      "min": 0,
+      "max": 1,
+      "mean": 0.363,
+      "share_zero": 0.637
+    },
+    "new_false_alarms": {
+      "median": 0.0,
+      "p05": 0,
+      "p95": 0,
+      "min": 0,
+      "max": 0,
+      "mean": 0.0,
+      "share_zero": 1.0
+    },
+    "recovered": {
+      "median": 0.0,
+      "p05": 0,
+      "p95": 0,
+      "min": 0,
+      "max": 0,
+      "mean": 0.0,
+      "share_zero": 1.0
+    },
+    "defect_scans_median": 301.0,
+    "normal_scans_median": 156.0,
+    "raw_tp_median": 13.0,
+    "r33_tp_median": 11.0
+  },
+  "q95_paired": {
+    "median_difference_class_minus_pooled": 15.0,
+    "share_class_higher": 1.0,
+    "share_equal": 0.0
+  },
+  "q99_paired": {
+    "median_difference_class_minus_pooled": 13.0,
+    "share_class_higher": 1.0,
+    "share_equal": 0.0
+  },
+  "protocol": {
+    "seed": 20261207,
+    "draws": 1000,
+    "split": "normal scans split 50/50 within each class; defects never in estimation",
+    "total_scans": 603,
+    "total_normal": 302,
+    "total_defect": 301,
+    "classes": 12,
+    "threshold_rule": "nearest rank on raw 3-D normal scores"
+  }
+}
