@@ -2,9 +2,6 @@
 
 Online Resource 2 of the manuscript *Distance Scale and Rank Reversals in a 3D Anomaly Scorer*, submitted to **Journal of Intelligent Manufacturing**.
 
-Haodong Chen, Zaiwang Sun, Zeqi Song, Junsi Zhang, Zhenjie Yang (corresponding author, 784607618@qq.com)
-
-College of Mechanical and Electrical Engineering, Yunnan Agricultural University, Kunming 650201, Yunnan, China
 
 ## What is in here
 
